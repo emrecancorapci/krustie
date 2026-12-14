@@ -12,10 +12,10 @@ edition = "2024"
 
 [dependencies]
 dyn-clone = "1.0.20"
-flate2 = "1.1.9"
-regex = "1.12.3"
-serde_json = "1.0.149"
-tokio = { version = "1.52.0", features = ["full"]}
+flate2 = "1.1.11"
+regex = "1.13.2"
+serde_json = "1.0.157"
+tokio = { version = "1.54.2", features = ["full"]}
 
 [profile.dev]
 opt-level = 0
